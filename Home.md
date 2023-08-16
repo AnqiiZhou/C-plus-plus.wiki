@@ -9,3 +9,5 @@ Welcome to the C-plus-plus wiki!
 4-类的静态成员
 
 5-对象指针与对象数组
+
+6-类的友元
