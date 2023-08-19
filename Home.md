@@ -11,3 +11,7 @@ Welcome to the C-plus-plus wiki!
 5-对象指针与对象数组
 
 6-类的友元
+
+7-类的继承
+
+8-虚函数与多态
